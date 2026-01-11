@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Study Spot Finder</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <h1>📍 Study Spot Finder</h1>
+      <p>Discover quiet and comfortable places to study</p>
+    </header>
+
+    <!-- Controls (filter buttons) -->
+    <div class="controls">
+      <button onclick="filterSpots('All')">All</button>
+      <button onclick="filterSpots('Library')">Library</button>
+      <button onclick="filterSpots('Cafe')">Cafe</button>
+      <button onclick="filterSpots('Student Lounge')">Student Lounge</button>
+    </div>
+
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- Legend -->
+   <div class="legend">
+  <h4>Legend</h4>
+  <p><img src="https://cdn-icons-png.flaticon.com/512/29/29302.png" class="legend-icon"> Library</p>
+  <p><img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" class="legend-icon"> Cafe</p>
+  <p><img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="legend-icon"> Student Lounge</p>
+</div>
+
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>

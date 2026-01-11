@@ -1,0 +1,90 @@
+/* Reset & body */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Main container */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  margin-bottom: 5px;
+  font-size: 2em;
+}
+
+header p {
+  color: #555;
+  font-size: 1.1em;
+}
+
+/* Control buttons */
+.controls {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  padding: 10px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2c7be5;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background-color: #1a5dc9;
+  transform: translateY(-2px);
+}
+
+/* Map */
+#map {
+  height: 550px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+}
+
+/* Legend */
+.legend {
+  background: white;
+  padding: 12px 15px;
+  border-radius: 10px;
+  width: 200px;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.legend h4 {
+  margin-top: 0;
+  font-size: 1.1em;
+}
+
+/* Optional: make legend items bold */
+.legend p {
+  margin: 5px 0;
+  font-weight: 500;
+}
+.legend-icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
